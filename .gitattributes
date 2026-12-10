@@ -1,0 +1,58 @@
+* text=auto
+# 二进制资产禁止文本化 diff
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.gif binary
+*.psd binary
+*.mp4 binary
+*.mov binary
+*.zip binary
+*.tar.gz binary
+*.ttf binary
+*.otf binary
+*.xdb binary
+*.db binary
+*.apk binary
+*.ipa binary
+*.dylib binary
+*.so binary
+*.dll binary
+*.exe binary
+*.jar binary
+
+
+# ===== 二进制资产走 LFS（可选，取消注释即启用）=====
+# 现状：二进制文件直接进 Git 历史，仓库体积已膨胀到 GB 级。
+# 启用方式（需要本机装 git-lfs，且只对「新提交」生效）：
+#   1) git lfs install
+#   2) 取消下面注释
+#   3) git add --renormalize . && git commit -m "chore: 图片/视频/二进制改走 LFS"
+# 历史文件不会被自动迁移；要真正瘦身必须重写历史，见 docs/仓库体积说明.md。
+#
+# *.png   filter=lfs diff=lfs merge=lfs -text
+# *.jpg   filter=lfs diff=lfs merge=lfs -text
+# *.jpeg  filter=lfs diff=lfs merge=lfs -text
+# *.webp  filter=lfs diff=lfs merge=lfs -text
+# *.gif   filter=lfs diff=lfs merge=lfs -text
+# *.psd   filter=lfs diff=lfs merge=lfs -text
+# *.mp4   filter=lfs diff=lfs merge=lfs -text
+# *.mov   filter=lfs diff=lfs merge=lfs -text
+# *.zip   filter=lfs diff=lfs merge=lfs -text
+# *.tar.gz filter=lfs diff=lfs merge=lfs -text
+# *.7z    filter=lfs diff=lfs merge=lfs -text
+# *.ttf   filter=lfs diff=lfs merge=lfs -text
+# *.otf   filter=lfs diff=lfs merge=lfs -text
+# *.xdb   filter=lfs diff=lfs merge=lfs -text
+# *.db    filter=lfs diff=lfs merge=lfs -text
+# *.sqlite filter=lfs diff=lfs merge=lfs -text
+# *.apk   filter=lfs diff=lfs merge=lfs -text
+# *.ipa   filter=lfs diff=lfs merge=lfs -text
+# *.dylib filter=lfs diff=lfs merge=lfs -text
+# *.so    filter=lfs diff=lfs merge=lfs -text
+# *.dll   filter=lfs diff=lfs merge=lfs -text
+# *.exe   filter=lfs diff=lfs merge=lfs -text
+# *.jar   filter=lfs diff=lfs merge=lfs -text
+# *.onnx  filter=lfs diff=lfs merge=lfs -text
+# *.bin   filter=lfs diff=lfs merge=lfs -text
